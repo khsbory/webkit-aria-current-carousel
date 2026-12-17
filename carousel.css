@@ -1,0 +1,36 @@
+body {
+  margin: 2rem auto;
+  max-width: 44rem;
+  padding: 0 1rem;
+  color: #171717;
+  background: #fff;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+h1 { line-height: 1.2; }
+section { margin-block: 1.5rem; }
+.slide {
+  padding: 1.25rem;
+  border-radius: .4rem;
+  background: #ecf3ff;
+  color: #142e4f;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+[hidden] { display: none !important; }
+.pagination { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: .75rem; }
+button {
+  min-height: 44px;
+  padding: .35rem .75rem;
+  border: 2px solid #27476a;
+  border-radius: .25rem;
+  background: #fff;
+  color: #142e4f;
+  font: inherit;
+  cursor: pointer;
+}
+
+button.is-current { background: #142e4f; color: #fff; text-decoration: underline; }
+:focus-visible { outline: 3px solid #b64200; outline-offset: 2px; }
+footer { margin-top: 2rem; font-size: .9rem; }

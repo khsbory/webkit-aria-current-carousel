@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>aria-current carousel test (Variant B)</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="carousel.css">
+  <script defer src="carousel.js"></script>
+</head>
+<body>
+  <main>
+    <h1 id="test-title">aria-current carousel test (Variant B)</h1>
+    <p>With VoiceOver on, move to the next paragraph and leave the VoiceOver cursor there for at least 12 seconds. Do not move to the slide buttons. Listen for any slide button announcements.</p>
+    <p>The library opens at nine in the morning. The reading room is on the second floor.</p>
+    <section aria-label="Promotions" data-variant="B">
+      <div class="slide" data-slide="1">Slide 1: Winter Sale</div>
+      <div class="slide" data-slide="2" hidden>Slide 2: Spring Preview</div>
+      <div class="slide" data-slide="3" hidden>Slide 3: Summer Specials</div>
+      <div class="slide" data-slide="4" hidden>Slide 4: Autumn Offers</div>
+      <div class="pagination">
+        <button type="button" data-slide="1" class="is-current" aria-current="true">Slide 1</button>
+        <button type="button" data-slide="2" aria-current="false">Slide 2</button>
+        <button type="button" data-slide="3" aria-current="false">Slide 3</button>
+        <button type="button" data-slide="4" aria-current="false">Slide 4</button>
+      </div>
+      <button type="button" id="rotation">Pause rotation</button>
+    </section>
+    <p>There is a public garden across the street from the library.</p>
+    <p>The garden has a narrow path and a bench near the entrance.</p>
+    <p><a href="#test-title">Back to the start of the test</a></p>
+  </main>
+  <footer>
+    <p><strong>Variant B:</strong> The current slide button has <code>aria-current="true"</code>. The other buttons have <code>aria-current="false"</code>. Compare <a href="index.html">Variant A</a> and <a href="control.html">Variant C</a>. The default interval is 4 seconds; add <code>?interval=6</code> to use 6 seconds instead.</p>
+  </footer>
+</body>
+</html>
